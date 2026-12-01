@@ -9,6 +9,7 @@ A starter framework for discovering older APIs, reconstructing OpenAPI definitio
 3. [LLM reconstruction prompt](prompts/reconstruct-api.md)
 4. [API documentation template](templates/api-record.md)
 5. [F5 and Akamai enforcement plan](docs/waf-enforcement.md)
+6. [Microsoft 365 Copilot agent package](agents/copilot/README.md)
 
 ## Pilot
 
