@@ -1,0 +1,49 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Synthetic management example",
+    "version": "0.0.0-example"
+  },
+  "servers": [
+    {
+      "url": "https://monitor.example.com:8443"
+    }
+  ],
+  "paths": {
+    "/actuator/health": {
+      "get": {
+        "operationId": "exampleHealth",
+        "x-inventory-row-id": "EXAMPLE-EP-003",
+        "security": [
+          {
+            "clientCertificate": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Synthetic health response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "clientCertificate": {
+        "type": "mutualTLS"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "system_id": "EXAMPLE-SYS-001",
+  "system_name": "Example Shop",
+  "submission_id": "EXAMPLE-SYS-001_20261202_v1",
+  "submitted_at": "2026-12-02",
+  "owner": "Example app team",
+  "package_status": "synthetic example only",
+  "source_build": "not a real build",
+  "documents": [
+    {
+      "file": "specs/orders-test.openapi.json",
+      "format": "OpenAPI 3.0.3",
+      "environment": "Test",
+      "listener_base_url": "https://shop.example.com",
+      "inventory_row_ids": [
+        "EXAMPLE-EP-001"
+      ],
+      "generation_method": "Hand-authored synthetic example",
+      "tool_version": "Not applicable",
+      "validation_status": "Illustrative; not validated with an OpenAPI validator",
+      "known_gaps": [
+        "Only one synthetic operation; not a real contract"
+      ]
+    },
+    {
+      "file": "specs/management-test.openapi.json",
+      "format": "OpenAPI 3.1.0",
+      "environment": "Test",
+      "listener_base_url": "https://monitor.example.com:8443",
+      "inventory_row_ids": [
+        "EXAMPLE-EP-003"
+      ],
+      "generation_method": "Hand-authored synthetic example",
+      "tool_version": "Not applicable",
+      "validation_status": "Illustrative; not validated with an OpenAPI validator",
+      "known_gaps": [
+        "Metrics exporter is outside this document"
+      ]
+    }
+  ]
+}

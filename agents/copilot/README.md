@@ -31,6 +31,8 @@ The agent name and instructions fit the documented 30-character name and 8,000-c
 
 ## Inventory-first workflow
 
+For manual first-pass collection, attach the [flattened workbook](../../templates/Application-Endpoint-Inventory-First-Pass.xlsx) and use the [inventory CSV prompt](../../prompts/first-pass-inventory-csv.md). It uses the workbook's exact columns and authentication dropdown values, keeps Unknown explicit, and separates CMDB system identity from endpoint row identity. This is a task prompt to supply alongside the installed agent instructions, not a replacement for the later contract-generation mode.
+
 For the current programme, ask for endpoints.csv and coverage.md from existing specs, route exports and configuration. Include framework and system endpoints using [the collection guide](../../docs/collection-tools.md). Full OpenAPI enrichment is a later optional task. Record source coverage and unknown exposure.
 
 ## Contract-generation workflow

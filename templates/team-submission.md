@@ -1,5 +1,7 @@
 # Team endpoint submission
 
+For the initial collection, prefer the [flattened workbook](Application-Endpoint-Inventory-First-Pass.xlsx) and [short instructions](../docs/first-pass-instructions.md). This form remains a detailed follow-up option. Submit contracts in a dated `SYSTEM_ID_YYYYMMDD_v1.zip` package with a manifest and gaps document, linked from the inventory. See the [synthetic example](../examples/EXAMPLE-SYS-001/).
+
 ## Submission metadata
 
 | Field | Value |

@@ -16,6 +16,18 @@ The immediate deliverable is an inventory with evidence and visible gaps. Detail
 
 ## Start the inventory
 
+For the first team submission, use the **flattened workbook**. Each row combines the CMDB system ID/name, listener and endpoint. Unknown authentication and incomplete route discovery are valid first-pass entries.
+
+- [First-pass workbook with synthetic examples](templates/Application-Endpoint-Inventory-First-Pass.xlsx)
+- [First-pass instructions and optional agent prompt](docs/first-pass-instructions.md)
+- [Standalone agent prompt for inventory CSV](prompts/first-pass-inventory-csv.md)
+- [Matching blank CSV header](templates/first-pass-inventory.csv)
+- [Synthetic system submission ZIP](examples/EXAMPLE-SYS-001_20261202_v1.zip) and [readable package files](examples/EXAMPLE-SYS-001/)
+
+The workbook includes OpenAPI generation examples, limitations and SharePoint submission guidance. Fill the inventory first, submit existing contracts when available, and generate missing contracts later. Evidence and test-planning tabs remain optional at this stage. Exclude rows marked **Example** from real inventory and scanner inputs.
+
+Use `SYSTEM_ID_YYYYMMDD_v1.zip` for each submission and paste its private SharePoint link into the inventory. Include a manifest mapping specifications to inventory row IDs, listeners and environments. These are handoff templates; no SharePoint site, tenant agent or scanner is deployed by this repository.
+
 1. Agree domains, cloud accounts, address ranges, environments, tenants and third-party ownership boundaries.
 2. Collect team submissions and infrastructure publication exports.
 3. Include system/management listeners and endpoints explicitly.
@@ -40,6 +52,9 @@ Both agents support inventory mode. Manual notes and deterministic exports are v
 Agent instructions and evaluation scenarios are supplied. Tenant installation, live evaluation and automated discovery integrations remain pending.
 
 ## Later reference material
+
+- [Detailed collection and contract instructions](docs/detailed-collection-instructions.md)
+- [Original normalized workbook](templates/reference/Application-Endpoint-Inventory.xlsx) — optional later-stage reference; teams should start with the flattened workbook above.
 
 - [API discovery and contract validation](docs/discovery-workflow.md)
 - [Open-source documentation tools and portal options](docs/tools-and-portal.md)
