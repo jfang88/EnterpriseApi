@@ -20,6 +20,7 @@ For the first team submission, use the **flattened workbook**. Each row combines
 
 - [First-pass workbook with synthetic examples](templates/Application-Endpoint-Inventory-First-Pass.xlsx)
 - [First-pass instructions and optional agent prompt](docs/first-pass-instructions.md)
+- [Generate OpenAPI JSON/YAML without AI — exact steps](docs/generate-openapi-first-pass.md)
 - [Standalone agent prompt for inventory CSV](prompts/first-pass-inventory-csv.md)
 - [Matching blank CSV header](templates/first-pass-inventory.csv)
 - [Synthetic system submission ZIP](examples/EXAMPLE-SYS-001_20261202_v1.zip) and [readable package files](examples/EXAMPLE-SYS-001/)

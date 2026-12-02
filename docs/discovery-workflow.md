@@ -1,5 +1,7 @@
 # Discover and document an older API
 
+For framework-specific, non-AI export commands and JSON/YAML submission steps, use [Generate a first-pass OpenAPI file](generate-openapi-first-pass.md). The same steps are included in the workbook's **Generate OpenAPI** addendum.
+
 ## Collect evidence
 
 Start with the deployed source revision, route registrations, request and response models, validation code, serializers, authentication middleware, gateway configuration and existing tests. Record environment and feature flags.
