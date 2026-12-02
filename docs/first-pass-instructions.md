@@ -12,9 +12,9 @@ Include a mount prefix in the base URL only once. For base URL https://shop.exam
 
 ## What to fill now
 
-Amber columns B:N hold application/system, owner/team, environment, listener base URL, endpoint path, method, type, purpose, intended exposure, authentication, exposure decision and notes/gaps. Unknown is acceptable. If only a host is known, enter it with Unknown path and method and explain the missing route review.
+Amber B:I contains priority manual fields: CMDB system ID/name, owner, environment, intended exposure, decision status, system review and notes. Blue J:N contains OpenAPI-capable fields: listener URL, path, method, description and authentication. Row 5 flags where review or optional source content is required. Purple O is interface classification, which requires interpretation. Amber P:R contains runtime, platform and submission link. Grey S:U contains row ID, source reference and record type.
 
-Grey columns O:T hold language/runtime, framework/platform, system endpoint review, Row ID and existing spec/source reference. Fill these if readily available. The central team can assign Row IDs later. Review system endpoints before claiming coverage is complete.
+The colours indicate potential sources, not completed automation or verified facts. No importer is built into this workbook. If a specification is unavailable or incomplete, fill the blue fields manually or use Unknown. System name/contact hints from a spec do not replace confirmed CMDB identity and ownership. Preserve manual decisions on re-import and flag conflicts.
 
 Include APIs, pages/forms, static content, callbacks, WebSockets, health/readiness, metrics, administration, diagnostics and documentation interfaces. Include shared platform, proxy and sidecar interfaces even where they are not created by application code. Create another row for a separate management port or hostname.
 
