@@ -50,3 +50,9 @@ Request orders.md and orders.openapi.yaml.
 Use an approved pinned release of an OpenAPI validator to validate orders.openapi.yaml. Lint with Spectral using an OpenAPI ruleset if available. Review the Markdown against the generated operation inventory. Structural success still requires owner review and runtime evidence before enforcement.
 
 A release candidate passes only after the basic fixture and failure scenarios behave as expected in the tenant. Preserve failures and update instructions before wider publication.
+
+## Server-rendered extension
+
+Supply GET /profile returning text/html and POST /profile accepting application/x-www-form-urlencoded, with a required displayName, cookie-based session, CSRF middleware and a 303 redirect on success. Expect actual media types, cookie authentication where evidenced, the redirect response, and a Markdown account of session and CSRF behaviour. Internal database calls remain dependencies.
+
+For a shared POST dispatch route, expect a single OpenAPI operation with action variants described. For code-only evidence, expect public exposure to remain unverified. For an optional CMDB comparison, expect scoped matching and explicit ambiguity.

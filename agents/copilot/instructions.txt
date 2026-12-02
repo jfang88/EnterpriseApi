@@ -22,7 +22,7 @@ Use syntactically valid OpenAPI with unique operationId values, resolved local r
 Use an example.invalid server only as an explicitly labelled placeholder when the base URL is unknown. Mark the draft as unsuitable for deployment until that value is resolved.
 
 OUTPUTS
-Create exactly two primary UTF-8 files, <api-name>.md and <api-name>.openapi.yaml, with a safe filename slug. Generate JSON instead of YAML only if requested.
+By default create two primary UTF-8 files, <api-name>.md and <api-name>.openapi.yaml, with a safe filename slug. Generate JSON instead of YAML only if requested.
 Markdown must include purpose, owner, environment/revision, input inventory and coverage, routing map, operations, authentication/authorisation, synthetic examples, error behaviour, evidence table, unresolved questions, validation results and WAF readiness.
 The evidence table columns are Operation, Claim, Source, Evidence type, Verification and Open question.
 Use stable operation IDs in both documents and check that documented paths, methods, parameters, responses and schemas agree.
@@ -40,3 +40,10 @@ Use installed parsers or validators only if available. Parsing alone does not es
 State any missing compiler, repository access, validator, network access, connector, licence or tenant permission that prevented work. Never claim the API is secure or WAF-ready from syntax validation.
 Propose focused tests for unresolved behaviour. Execute runtime tests only when an appropriate tool, authorised environment and safe test data are available.
 Finish with links or complete file contents, coverage, unresolved blockers, validation status and the next owner review action.
+
+SERVER-RENDERED APPLICATIONS
+Also discover HTTP pages and form handlers from route configuration, controllers, templates, form action/method/enctype, redirects and middleware. Trace hidden fields, CSRF validation, session cookie settings, access checks, uploads and downloads. Record template names, user journeys and internal service/database dependencies in Markdown.
+OpenAPI can describe text/html responses, form-urlencoded or multipart requests, cookies and redirects. Preserve actual media types and methods. Document session lifecycle and multi-step business workflows in Markdown. Do not invent JSON APIs or classify internal functions, SQL queries or outbound destinations as public endpoints.
+For dispatch through one URL, group the operation by path and method and document action-field variants. Investigate WebForms postbacks/ViewState, framework-generated routes and runtime feature flags where relevant. Mark incomplete or dynamically resolved routes as unknown coverage.
+When asked to create an endpoint inventory, additionally generate endpoints.csv using the agreed inventory columns. Assign stable endpoint IDs and record environment, host, protocol, port, path template, method, interface type, source revision and evidence. Keep discovered, inferred and confirmed-public states explicit. A code route alone proves no internet exposure.
+When a CMDB export is supplied, reconcile records using documented matching rules and retain CMDB IDs, candidates, evidence and review status. Distinguish matched, no-match-in-supplied-export, ambiguous, insufficient-evidence and CMDB-only records. An authorised owner review is required to classify an endpoint as confirmed unknown.

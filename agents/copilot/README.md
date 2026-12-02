@@ -45,3 +45,9 @@ When automatic repository reads, validation, SharePoint writes or Git pull reque
 - [Discovery workflow](../../docs/discovery-workflow.md)
 - [Internal publishing options](../../docs/tools-and-portal.md)
 - [WAF enforcement plan](../../docs/waf-enforcement.md)
+
+## Server-rendered application discovery
+
+The agent also traces page routes, forms, redirects and session behaviour into Markdown and appropriate HTTP OpenAPI operations. Supply templates, form handlers, middleware and route configuration. Optional endpoint inventory and CMDB reconciliation use the [inventory guide](../../docs/endpoint-inventory.md).
+
+Use the separate [Application Protection Planner](../protection/README.md) for the full cross-layer protection plan.

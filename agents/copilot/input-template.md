@@ -26,3 +26,9 @@ List inaccessible dependencies, feature flags, supported older clients, schedule
 ## Requested output
 
 Create <api-name>.md and <api-name>.openapi.yaml as downloadable UTF-8 files. Include an evidence table, source coverage and unresolved questions. Report parsing, structural OpenAPI validation, cross-document consistency and runtime testing separately. Where file generation is unavailable, return complete file contents with save filenames.
+
+## Server-rendered and inventory inputs
+
+Supply view/template paths, form actions, encoding, postback dispatch, cookie/session and CSRF middleware, role checks and backend dependencies. Mark public exposure evidence separately from code routes.
+
+For inventory reconciliation, include the endpoint CSV, CMDB export, column definitions, export filters/snapshot date and known CI relationships. Request endpoints.csv and a reconciliation table in the Markdown in addition to the two default files.

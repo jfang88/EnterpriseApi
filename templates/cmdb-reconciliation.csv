@@ -1,0 +1,1 @@
+endpoint_id,cmdb_ci_id,candidate_ci_ids,cmdb_snapshot_time,cmdb_export_scope,normalised_identity,matching_rule,evidence_ref,status,confidence,confidence_reason,reviewer,review_date,resolution,next_action
