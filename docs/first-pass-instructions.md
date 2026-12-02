@@ -41,7 +41,7 @@ Use exactly one Authentication dropdown value per endpoint: Unknown; None / anon
 
 ## System identity, examples and submission
 
-Use System ID (CMDB) and System name at the front of every row. Preserve the ID as text. If not registered, use a unique PENDING-team-number and resolve it centrally. Inventory rows 7–11 are synthetic examples. Remove them or filter Record type = Example before consolidation or testing. Set real records to Actual.
+Use System ID (CMDB) and System name at the front of every row. Preserve the ID as text. If not registered, use a unique PENDING-team-number and resolve it centrally. Inventory rows 7–27 are synthetic examples. Remove them or filter Record type = Example before consolidation or testing. Set real records to Actual.
 
 Use the Submission tab for SharePoint handoff. Prefer SYSTEM_ID_YYYYMMDD_v1.zip under Submissions/SYSTEM_ID/. Paste the exact archive link into Submission package link and the relative contract filename into Spec / source reference. Include manifest.json, README.md, specs and coverage-and-gaps.md. Keep separate contracts per service/version/listener where needed. The manifest maps each contract to inventory Row IDs, environment, listener and generation/validation details.
 
@@ -64,3 +64,8 @@ Unknown is explicitly acceptable for the first pass. Choose one of the following
 - Other
 
 For multiple mechanisms, put the details and AND/OR relationship in Notes / gaps. Select Other for a known unlisted mechanism, then name it in the notes. Do not treat missing evidence as anonymous access. Extend the dropdown validation when adding rows beyond the template.
+
+
+## Clone common endpoint combinations
+
+START.HERE is the first tab and opens by default. Inventory rows 7–27 show synthetic combinations including pages/forms, static files, OAuth APIs, API keys, callbacks with HMAC, mTLS services, combined authentication, legacy admin, WebSocket, GraphQL, SOAP, health/metrics and disabled diagnostics. Clone matching rows, replace system identity, ownership, environment, listener, path, auth and intended exposure. Assign a real unique Row ID, clear example spec/package references and set Record type to Actual. Delete unused examples. Examples are not recommended exposure policies or proof of reachability. Unknown remains valid. The sample ZIP covers only its two original example operations.
