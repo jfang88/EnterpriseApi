@@ -1,41 +1,52 @@
-# Enterprise API documentation
+# Internet-facing web interface inventory
 
-A starter framework for discovering older APIs, reconstructing OpenAPI definitions, publishing internal documentation, and progressively validating API constraints for F5 and Akamai.
+Build a maintained inventory of internet-facing web interfaces, including application pages, APIs, framework endpoints and infrastructure management interfaces. Use that inventory to scope security testing and later protection improvements.
 
-## Start here
+## Delivery order
 
-1. [Discovery and validation workflow](docs/discovery-workflow.md)
-2. [Open-source tools and internal portal plan](docs/tools-and-portal.md)
-3. [LLM reconstruction prompt](prompts/reconstruct-api.md)
-4. [API documentation template](templates/api-record.md)
-5. [F5 and Akamai enforcement plan](docs/waf-enforcement.md)
-6. [Microsoft 365 Copilot API agent](agents/copilot/README.md)
-7. [Application protection agent](agents/protection/README.md)
-8. [Mixed and server-rendered application protection](docs/application-protection.md)
-9. [Internet endpoint inventory and CMDB reconciliation](docs/endpoint-inventory.md)
-10. [Team submissions and inventory accuracy](docs/team-submissions-and-accuracy.md)
+| Phase | Outcome | Main guide |
+|---|---|---|
+| 1. Establish scope and collect evidence | Candidate hosts, listeners and routes from teams and platform owners | [Inventory programme](docs/inventory-programme.md) |
+| 2. Reconcile and validate exposure | Owned records, CMDB matches, discrepancies and evidence of reachability | [Inventory and reconciliation](docs/endpoint-inventory.md) |
+| 3. Prepare and run security testing | Reviewed target sets, authenticated journeys and tracked coverage | [Testing handoff](docs/inventory-programme.md#phase-3--prepare-security-testing) |
+| 4. Plan and improve protection | Route-specific application, F5 and Akamai controls | [Application protection](docs/application-protection.md) |
+| 5. Maintain coverage | Release diffs, periodic discovery and retesting | [Inventory programme](docs/inventory-programme.md) |
 
-## Pilot
+The immediate deliverable is an inventory with evidence and visible gaps. Detailed schemas and protection design can follow. Existing protections remain part of operational evidence. Urgent exposures discovered during inventory go through the normal incident/remediation process.
 
-Choose one API with an available owner, source code and a test environment. Inventory its operations, draft the contract, record evidence, review with the owner, test representative workflows, and publish the reviewed documentation internally. Evaluate WAF constraints operation by operation after verification.
+## Start the inventory
 
-## Project status
+1. Agree domains, cloud accounts, address ranges, environments, tenants and third-party ownership boundaries.
+2. Collect team submissions and infrastructure publication exports.
+3. Include system/management listeners and endpoints explicitly.
+4. Reconcile sources and CMDB records, then validate public exposure within authorised scope.
+5. Publish the reviewed inventory and unresolved gaps for test planning.
 
-This repository contains guidance and templates. An internal portal, API inventory, deployment pipeline and WAF integrations remain to be implemented.
+- [Programme phases and acceptance criteria](docs/inventory-programme.md)
+- [Practical collection tools for teams](docs/collection-tools.md)
+- [Framework and system endpoint coverage](docs/system-endpoints.md)
+- [Team submissions and accuracy](docs/team-submissions-and-accuracy.md)
+- [Team submission form](templates/team-submission.md)
+- [Endpoint CSV](templates/internet-endpoints.csv)
+- [CMDB reconciliation CSV](templates/cmdb-reconciliation.csv)
 
-Documentation can progress through draft, owner-reviewed and tested states. WAF enforcement approval is recorded separately for each operation, platform and environment.
+## Agent-assisted work
+
+Both agents support inventory mode. Manual notes and deterministic exports are valid inputs.
+
+- [API Documenter](agents/copilot/README.md) extracts HTTP interfaces and can later enrich OpenAPI contracts.
+- [Application Protection Planner](agents/protection/README.md) consolidates mixed interfaces and CMDB evidence in inventory mode. Protection mode is used in phase 4.
+
+Agent instructions and evaluation scenarios are supplied. Tenant installation, live evaluation and automated discovery integrations remain pending.
+
+## Later reference material
+
+- [API discovery and contract validation](docs/discovery-workflow.md)
+- [Open-source documentation tools and portal options](docs/tools-and-portal.md)
+- [LLM reconstruction prompt](prompts/reconstruct-api.md)
+- [API record template](templates/api-record.md)
+- [F5 and Akamai enforcement](docs/waf-enforcement.md)
 
 ## Information handling
 
-Use synthetic examples in this repository. Store real internal API definitions, hostnames, source extracts and operational evidence in an organisation-approved private location. Remove credentials, tokens and sensitive payload values before processing captures with an LLM or publishing examples.
-
-## Suggested next implementation tasks
-
-- Select the pilot API and record its owner, runtime and deployed revision.
-- Populate the API record and extract the initial definition.
-- Add Spectral validation to the selected specification workflow.
-- Publish reviewed definitions through an internal Scalar reference site.
-- Evaluate Backstage when catalogue ownership, search and dependencies justify it.
-- Validate platform-specific imports and alert behaviour before WAF enforcement.
-
-Tool and vendor references are linked in the supporting documents. Check compatibility against installed versions and licensed features.
+This repository contains public-safe guidance and blank templates. Store real endpoints, origins, CMDB exports and security findings in approved private storage. Preserve evidence references and source revisions while removing secrets and sensitive payload examples.

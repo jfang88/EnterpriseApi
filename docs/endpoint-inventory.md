@@ -1,5 +1,9 @@
 # Internet-facing endpoint repository and CMDB reconciliation
 
+## Programme priority
+
+Follow [the inventory programme](inventory-programme.md). Current work collects and reconciles endpoints, including [system interfaces](system-endpoints.md). Capture existing protection metadata when available and use unknown for gaps. Protection design and security testing follow reviewed scope. Include listener-level records even when route details are incomplete.
+
 ## Purpose and storage
 
 Build a versioned inventory of intended and observed internet-facing services, then reconcile it with CMDB records. Support manual capture first and agent-assisted extraction from supplied evidence. Store real inventory, origins, CMDB exports and findings in approved private storage.
@@ -13,6 +17,10 @@ Use a stable endpoint_id independent of IP changes. For HTTP, distinguish enviro
 For non-HTTP internet services, use protocol, hostname/address, port and service identity with path/method set to not-applicable. Standard HTTP WAF controls require an applicable HTTP path; identify network/protocol controls for other services.
 
 Maintain host/service-level records and route-level children as the estate grows. Avoid copying every TLS or DNS observation into every route indefinitely. Relate services to CMDB CIs, applications, origins, certificates, policies and dependencies by stable IDs. The flat CSV is an initial exchange format.
+
+## Required initial fields
+
+Start with endpoint_id, protocol, hostname, port, environment, path_template/method or explicit unknown, endpoint_category, origin_component, technical_owner/platform_owner or unassigned, evidence_ref, collection_time, intended_audience and observed_reachability. Other fields enrich the inventory as evidence arrives. WAF policy and full-schema fields can remain unknown during collection.
 
 ## What to capture
 

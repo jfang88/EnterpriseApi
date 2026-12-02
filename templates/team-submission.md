@@ -41,3 +41,13 @@ List HTML pages/forms, uploads/downloads, authentication callbacks, WebSockets, 
 List missing ownership, incomplete schemas, unverified publication, stale references and required follow-up.
 
 Provide real submissions through approved private storage. Remove secrets and sensitive payload examples before submission.
+
+## Mandatory system-interface review
+
+Report health/readiness, metrics, framework management, diagnostics, API documentation and platform/admin interfaces. Include separate management hostnames/ports, sidecars and vendor/framework routes. Record the platform owner if application ownership does not apply.
+
+| Category/component | Host/listener/path | Intended audience | Exposure evidence | Owner | Unknowns |
+|---|---|---|---|---|---|
+| | | | | | |
+
+Record review status as reviewed, partial or not reviewed. An empty list requires an evidence-backed explanation. Existing WAF and full-schema information can be completed in later phases.

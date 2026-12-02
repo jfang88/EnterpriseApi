@@ -20,7 +20,7 @@ A separate Microsoft 365 Copilot Agent Builder configuration for mixed web appli
 
 ## Outputs and workflow
 
-The agent produces application.md, interfaces.csv and protection-plan.md, plus reconciliation.csv when CMDB evidence is supplied. The API Documenter produces detailed Markdown and OpenAPI contracts for selected HTTP interfaces. Exchange endpoint IDs and source revisions between agents.
+The agent defaults to inventory mode and produces application.md and interfaces.csv, plus reconciliation.csv when CMDB evidence is supplied. Request protection mode explicitly in the later programme phase to produce protection-plan.md. Include framework/system endpoints and management listeners using [the system endpoint guide](../../docs/system-endpoints.md). The API Documenter produces detailed Markdown and OpenAPI contracts for selected HTTP interfaces. Exchange endpoint IDs and source revisions between agents.
 
 Manual capture is supported throughout. A spreadsheet can be the initial source, while the agent normalises entries and flags gaps. Automated discovery needs explicit repository, DNS, gateway, WAF or scanning integrations.
 
@@ -31,3 +31,5 @@ This is a ready-to-configure instruction package. Tenant installation, CMDB conn
 An E5 entitlement alone does not establish all Copilot capabilities. CMDB retrieval/writeback, private repository reads, live scans and policy deployment need configured tools, permissions and potentially additional licensing. User-provided exports support an initial manual workflow. Retrieval excerpts and model context limits require coverage tracking.
 
 The repository contains public-safe templates and guidance. Populate real inventory and CMDB data in an approved private repository or internal catalogue.
+
+Inventory-mode evaluation scenarios are in [inventory acceptance checks](../inventory-acceptance.md).

@@ -29,7 +29,11 @@ The agent name and instructions fit the documented 30-character name and 8,000-c
 | Review existing contract | Compare this OpenAPI definition with the supplied source revision and produce corrected Markdown and OpenAPI files with an evidence table. |
 | Review WAF readiness | Identify which documented constraints have enough evidence for F5/Akamai testing and list unresolved enforcement risks by operation. |
 
-## Recommended first use
+## Inventory-first workflow
+
+For the current programme, ask for endpoints.csv and coverage.md from existing specs, route exports and configuration. Include framework and system endpoints using [the collection guide](../../docs/collection-tools.md). Full OpenAPI enrichment is a later optional task. Record source coverage and unknown exposure.
+
+## Contract-generation workflow
 
 Paste a small service's route, model, validation and middleware excerpts with filenames and revision markers. Use synthetic test data. Ask for the two output files, then save them into the approved private repository. Use an external OpenAPI validator and owner review before treating the draft as verified.
 
@@ -51,3 +55,5 @@ When automatic repository reads, validation, SharePoint writes or Git pull reque
 The agent also traces page routes, forms, redirects and session behaviour into Markdown and appropriate HTTP OpenAPI operations. Supply templates, form handlers, middleware and route configuration. Optional endpoint inventory and CMDB reconciliation use the [inventory guide](../../docs/endpoint-inventory.md).
 
 Use the separate [Application Protection Planner](../protection/README.md) for the full cross-layer protection plan.
+
+Inventory-mode evaluation scenarios are in [inventory acceptance checks](../inventory-acceptance.md).

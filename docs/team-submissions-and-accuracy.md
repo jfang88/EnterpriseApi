@@ -1,5 +1,9 @@
 # Team submissions and inventory accuracy
 
+## Programme order
+
+Start with [inventory collection and reconciliation](inventory-programme.md). Use [team collection tools](collection-tools.md) and require a [system endpoint pass](system-endpoints.md) alongside API exports. Later phases prepare test scope and protection changes.
+
 ## Objective
 
 Create an accurate, evidence-backed endpoint inventory by reconciling team submissions, deployed configuration, observed traffic and CMDB relationships. Accept existing artefacts and framework-generated output so teams can contribute using their current tools.
@@ -17,7 +21,7 @@ Create an accurate, evidence-backed endpoint inventory by reconciling team submi
 
 Existing specifications should be the first request. Accept Swagger 2.0 and supported OpenAPI versions as source artefacts and preserve originals when producing a normalised representation. Record conversion losses and unresolved references.
 
-Detailed payload schemas can be enriched after initial endpoint identity, ownership, publication and protection coverage are established.
+Detailed payload schemas can be enriched after initial endpoint identity, ownership and publication evidence are established. Collect available protection metadata without making it a prerequisite for inventory submission.
 
 ## Submission package
 
@@ -75,7 +79,7 @@ Preserve log collection intervals, sampling, filters and retention. Rare workflo
 4. Compare with deployed configuration and route exports, including environment and release differences.
 5. Add traffic evidence and investigate unmatched requests.
 6. Match to CMDB services/CIs using scoped exports and documented relationships.
-7. Verify protection matching and mode at each intended inspection point.
+7. Record available existing protection references and defer detailed protection assessment to the later phase.
 8. Send discrepancies to the accountable owner and retain resolution evidence.
 
 | Discrepancy | Investigation |

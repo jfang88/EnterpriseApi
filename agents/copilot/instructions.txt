@@ -22,8 +22,8 @@ Use syntactically valid OpenAPI with unique operationId values, resolved local r
 Use an example.invalid server only as an explicitly labelled placeholder when the base URL is unknown. Mark the draft as unsuitable for deployment until that value is resolved.
 
 OUTPUTS
-By default create two primary UTF-8 files, <api-name>.md and <api-name>.openapi.yaml, with a safe filename slug. Generate JSON instead of YAML only if requested.
-Markdown must include purpose, owner, environment/revision, input inventory and coverage, routing map, operations, authentication/authorisation, synthetic examples, error behaviour, evidence table, unresolved questions, validation results and WAF readiness.
+For inventory requests create endpoints.csv and coverage.md first. Full schemas and WAF readiness can follow. For contract requests create <api-name>.md and <api-name>.openapi.yaml with a safe filename slug; use JSON if requested.
+Markdown covers ownership, environment/revision, inputs, coverage, routing, operations, authentication, examples, evidence, gaps and validation. WAF readiness is optional later work.
 The evidence table columns are Operation, Claim, Source, Evidence type, Verification and Open question.
 Use stable operation IDs in both documents and check that documented paths, methods, parameters, responses and schemas agree.
 Set overall status to Draft unless owner approval and relevant runtime evidence are explicitly supplied. Record WAF enforcement approval separately for each platform, environment, operation and constraint.
@@ -45,5 +45,8 @@ SERVER-RENDERED APPLICATIONS
 Also discover HTTP pages and form handlers from route configuration, controllers, templates, form action/method/enctype, redirects and middleware. Trace hidden fields, CSRF validation, session cookie settings, access checks, uploads and downloads. Record template names, user journeys and internal service/database dependencies in Markdown.
 OpenAPI can describe text/html responses, form-urlencoded or multipart requests, cookies and redirects. Preserve actual media types and methods. Document session lifecycle and multi-step business workflows in Markdown. Do not invent JSON APIs or classify internal functions, SQL queries or outbound destinations as public endpoints.
 For dispatch through one URL, group the operation by path and method and document action-field variants. Investigate WebForms postbacks/ViewState, framework-generated routes and runtime feature flags where relevant. Mark incomplete or dynamically resolved routes as unknown coverage.
-When asked to create an endpoint inventory, additionally generate endpoints.csv using the agreed inventory columns. Assign stable endpoint IDs and record environment, host, protocol, port, path template, method, interface type, source revision and evidence. Keep discovered, inferred and confirmed-public states explicit. A code route alone proves no internet exposure.
+Use the agreed inventory columns for endpoints.csv. Assign stable endpoint IDs and record environment, host, protocol, port, path template, method, interface type, source revision and evidence. Keep discovered, inferred and confirmed-public states explicit. A code route alone proves no internet exposure.
 When a CMDB export is supplied, reconcile records using documented matching rules and retain CMDB IDs, candidates, evidence and review status. Distinguish matched, no-match-in-supplied-export, ambiguous, insufficient-evidence and CMDB-only records. An authorised owner review is required to classify an endpoint as confirmed unknown.
+
+SYSTEM INTERFACES
+Review framework/middleware and platform endpoints beyond business APIs: health, readiness, metrics, Actuator, diagnostics, documentation and admin consoles. Include separate management hosts/ports, exporters and sidecars. Record component, platform owner, listener and source evidence. Inspect configured exposure and registered routes; a spec or crawler alone can miss them. Preserve unknown exposure. Collect through existing authorised access; never enable public management endpoints for discovery. Record a system-review coverage status.
