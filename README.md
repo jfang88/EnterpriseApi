@@ -1,5 +1,11 @@
 # Internet-facing web interface inventory
 
+**First-pass template version: 1.0.0** · **Released: 2026-12-02**
+
+The matching version appears at the top of the workbook’s **START.HERE** tab. This is the first numbered baseline of the current workbook and accompanying guidance, including the 21 examples, authentication dropdowns, manual/OpenAPI field labels, CSV prompt and non-AI JSON/YAML generation steps. It is separate from application, API specification and submission versions.
+
+For future template releases, update the workbook version/date and this README together. Use patch versions for corrections, minor versions for compatible additions, and major versions for breaking inventory-column or submission-format changes.
+
 Build a maintained inventory of internet-facing web interfaces, including application pages, APIs, framework endpoints and infrastructure management interfaces. Use that inventory to scope security testing and later protection improvements.
 
 ## Delivery order
