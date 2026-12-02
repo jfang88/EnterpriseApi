@@ -13,6 +13,7 @@ A starter framework for discovering older APIs, reconstructing OpenAPI definitio
 7. [Application protection agent](agents/protection/README.md)
 8. [Mixed and server-rendered application protection](docs/application-protection.md)
 9. [Internet endpoint inventory and CMDB reconciliation](docs/endpoint-inventory.md)
+10. [Team submissions and inventory accuracy](docs/team-submissions-and-accuracy.md)
 
 ## Pilot
 

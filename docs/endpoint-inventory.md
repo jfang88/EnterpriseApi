@@ -30,6 +30,10 @@ Maintain host/service-level records and route-level children as the estate grows
 
 Capture credentials as references to an approved secret store only. Avoid raw tokens, cookies, passwords and sensitive payloads. Exact origins and findings deserve restricted access.
 
+## Team submissions
+
+Accept existing OpenAPI/Swagger files, framework-generated definitions, Postman collections and manual route inventories. Use the [submission and accuracy workflow](team-submissions-and-accuracy.md) and [team submission template](../templates/team-submission.md) to retain provenance and compare documented, implemented, published, observed, owned and protected endpoints.
+
 ## Manual and agent-assisted capture
 
 1. Ask owners to enter known endpoints and attach evidence references.
